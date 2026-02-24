@@ -1,0 +1,27 @@
+﻿{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Ali Mirjalili",
+  "classifications": [ "Common", "Solution", "Arqom" ],
+  "identity": "Arqom.Default.SolutionTemplate.CSharp",
+  "name": "Arqom Default Solution Template",
+  "shortName": "arqomsln",
+  "sourceName": "ArqomTemplate",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "symbols": {
+    "namespace": {
+      "type": "parameter",
+      "replaces": "ArqomTemplate",
+      "FileRename": "ArqomTemplate",
+      "defaultValue": "ArqomTemplate"
+    },
+    "dbcontext": {
+      "type": "parameter",
+      "replaces": "DbContextName",
+      "FileRename": "DbContextName",
+      "defaultValue": "DbContextName"
+    }
+  }
+}

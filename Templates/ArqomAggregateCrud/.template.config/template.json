@@ -1,0 +1,39 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "Ali Mirjalili",
+    "classifications": [ "Common", "Code" ],
+    "identity": "Arqom.Default.AggregateRootTemplate.CSharp",
+    "name": "Arqom Default Aggregate Root Template",
+    "shortName": "arqomaggcrud",
+    "sourceName":"ArqomAggregateCrud",    
+    "tags": {
+      "language": "C#",
+      "type": "item"
+    },
+    "symbols": {
+      "namespace": {
+        "type": "parameter",
+        "replaces": "ArqomTemplate",
+        "FileRename": "ArqomTemplate",
+        "defaultValue": "ArqomTemplate"
+      },
+      "dbcontext": {
+        "type": "parameter",
+        "replaces": "DbContextName",
+        "FileRename": "DbContextName",
+        "defaultValue": "DbContextName"
+      },
+      "folder": {
+        "type": "parameter",
+        "replaces": "FolderName",
+        "FileRename": "FolderName",
+        "defaultValue": "FolderName"
+      },
+      "aggregate": {
+          "type": "parameter",
+          "replaces": "AggregateName",
+          "FileRename": "AggregateName",
+          "defaultValue": "AggregateName"
+      }  
+    }
+  }

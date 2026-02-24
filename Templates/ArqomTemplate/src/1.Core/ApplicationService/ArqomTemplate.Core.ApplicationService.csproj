@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+		<PropertyGroup>
+				<TargetFramework>net9.0</TargetFramework>
+				<ImplicitUsings>enable</ImplicitUsings>
+				<Nullable>enable</Nullable>
+		</PropertyGroup>
+
+		<ItemGroup>
+				<PackageReference Include="Arqom.Core.ApplicationServices" Version="9.0.4" />
+      <PackageReference Include="Arqom.Extensions.ObjectMappers.AutoMapper" Version="9.0.3" />
+		</ItemGroup>
+
+		<ItemGroup>
+		  <ProjectReference Include="..\Contracts\ArqomTemplate.Core.Contracts.csproj" />
+		</ItemGroup>
+
+</Project>

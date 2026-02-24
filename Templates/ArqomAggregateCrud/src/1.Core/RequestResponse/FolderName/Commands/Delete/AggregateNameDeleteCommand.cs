@@ -1,0 +1,8 @@
+﻿using Arqom.Core.RequestResponse.Commands;
+
+namespace ArqomTemplate.Core.RequestResponse.FolderName.Commands.Delete;
+
+public sealed class AggregateNameDeleteCommand : ICommand
+{
+    public int Id { get; set; }
+}
